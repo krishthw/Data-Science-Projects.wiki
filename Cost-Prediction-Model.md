@@ -15,4 +15,4 @@ The cost forecast varies for each Cost Breakdown Structure (CBS) depending on a 
 * Cluster historical projects based on available features using K-means clustering technique. 
 * After determining the optimal number of clusters (K) based on silhouette coefficients, the projects were grouped into families of relatively homogeneous categories. Within each of these groups, time series prediction was performed utilizing a Simple Vector Regression model. The Regression models were evaluated using R^2 and RMSE.
 * This hybrid model can predict project costs throughout it's life cycle based on known attributes.
-![](https://github.com/krishthw/Data-Science-Projects/blob/main/Images/Hybrid%20Kmeans-SVR.png)
+![](./Images/Hybrid%20Kmeans-SVR.png)
