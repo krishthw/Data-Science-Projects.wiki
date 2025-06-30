@@ -22,3 +22,7 @@ Customer reviews of Chase Bank were analyzed using natural language processing (
 * Customer reviews from four banks were analyzed using probabilistic topic modeling with Gensim’s LDA implementation to extract latent topics reflecting customer expectations and priorities.
 * To uncover actionable insights, topic modeling was applied separately to positive and negative reviews of Chase Bank, allowing for a comparative analysis of customer sentiment themes.
 * Using Gephi, semantic networks of the 1,000 most common bigrams from Chase reviews were generated. Network analysis was performed to evaluate degree, betweenness centrality, closeness centrality, and modularity, enabling the identification of influential terms and thematic communities.
+
+[Code](https://github.com/krishthw/Data-Science-Projects/blob/main/Bank-Customer-Reviews/Chase%20Customer%20Reviews.ipynb)
+
+
