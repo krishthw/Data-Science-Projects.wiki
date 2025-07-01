@@ -11,8 +11,6 @@ Customer reviews of Chase Bank were analyzed using natural language processing (
 * Wordcloud generation
 * Topic modeling based on the Latent Dirichlet Allocation (LDA) algorithm
 * Semantic Analytics
-
-
 ### Steps
 * Customer reviews for Chase Bank, Citibank, Bank of America, and Wells Fargo were scraped from the www.consumeraffairs.com website using Python Requests library.
 * Text data underwent preprocessing and descriptive analysis to extract mean ratings, temporal rating trends, and related patterns.
@@ -29,7 +27,7 @@ Customer reviews of Chase Bank were analyzed using natural language processing (
 ![](https://github.com/krishthw/Data-Science-Projects/blob/main/Images/topic_profile_chase.png)
 ![](https://github.com/krishthw/Data-Science-Projects/blob/main/Images/topics.png)
 * Using Gephi, semantic networks of the 1,000 most common bigrams from Chase reviews were generated. Network analysis was performed to evaluate degree, betweenness centrality, closeness centrality, and modularity, enabling the identification of influential terms and thematic communities.
-
+### More Information
 [Code](https://github.com/krishthw/Data-Science-Projects/blob/main/Bank-Customer-Reviews/Chase%20Customer%20Reviews.ipynb)
 
 
