@@ -18,6 +18,7 @@ Customer reviews of Chase Bank were analyzed using natural language processing (
 * Text data underwent preprocessing and descriptive analysis to extract mean ratings, temporal rating trends, and related patterns.
 ![](https://github.com/krishthw/Data-Science-Projects/blob/main/Images/rating_profile.png)
 * After removing non-alphabetic characters, a rule-based sentiment analyzer, VADER (Valence Aware Dictionary and sEntiment Reasoner), was used to classify reviews as positive, negative, or neutral.
+![](https://github.com/krishthw/Data-Science-Projects/blob/main/Images/sentiments.png)
 * Preprocessed the data by tokenizing, generating bigrams, removing stopwords and corpus-specific terms, lemmatizing, and discarding short tokens to enable downstream analysis.
 * Word clouds and the top 20 most frequent terms from positive and negative reviews were generated and compared across banks.
 * Customer reviews from four banks were analyzed using probabilistic topic modeling with Gensim’s LDA implementation to extract latent topics reflecting customer expectations and priorities.
